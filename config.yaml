@@ -1,8 +1,10 @@
-baseURL: https://hugo-toha.github.io
+baseURL: https://envestcc.github.io
 
 languageCode: en-us
 title: "John's Blog"
 theme: "toha"
+
+ignoreErrors: ["error-remote-getjson"]
 
 # Manage languages
 # For any more details, you can check the official documentation: https://gohugo.io/content-management/multilingual/
@@ -10,7 +12,7 @@ languages:
   en:
     languageName: English
     weight: 1
-  bn:
+  zh:
     languageName: বাংলা
     weight: 3
 
@@ -51,7 +53,7 @@ params:
     favicon: /images/site/favicon.png
 
   # GitHub repo of your site
-  gitRepo: https://github.com/hugo-toha/hugo-toha.github.io
+  gitRepo: https://github.com/envestcc/envestcc.github.io
   # Default branch of your Git repo
   gitBranch: main
 
@@ -76,7 +78,7 @@ params:
       # Share post on different social media
       shareButtons:
         facebook: true
-        twitter: true
+        twitter: false
         linkedin: true
         reddit: true
         whatsapp: true
@@ -125,7 +127,7 @@ params:
 
     # Enable Analytics
     analytics:
-      enabled: true
+      enabled: false
       # Google Analytics
       google:
         id: G-H4LBG7NDFZ
@@ -184,7 +186,7 @@ params:
     # Show/hide newsletter section in the footer. Default is "true".
     # Currently, it supports "mailchimp".
     newsletter:
-      enable: true
+      enable: false
       provider: mailchimp
       mailchimpURL: https://github.us1.list-manage.com/subscribe/post?u=19de52a4603135aae97163fd8&amp;id=094a24c76e
 
