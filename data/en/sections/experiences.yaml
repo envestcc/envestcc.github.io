@@ -11,54 +11,44 @@ section:
 # Your experiences
 experiences:
 - company:
-    name: Example Co.
-    url: "https://www.example.com"
-    location: Dhaka Branch
+    name: Tantan Co.
+    url: "https://tantanapp.com"
+    location: Beijing China
     # company overview
-    overview: Example Co. is a widely recognized company for cloud-native development. It builds tools for Kubernetes.
+    overview: Tantan Co. is a widely recognized company for socialize with strangers.
   positions:
-  - designation: Senior Software Engineer
-    start: Nov 2019
+  - designation: Staff Software Engineer
+    start: Nov 2021
     # don't provide end date if you are currently working there. It will be replaced by "Present"
-    # end: Dec 2020
+    end: Mar 2022
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Design and develop XYZ tool for ABC task
-    - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
-    - Lead backend team.
+    - Design and develop Monitor System for apps
+    - Design and develop Monitor System for micro-services
 
+  - designation: Senior Software Engineer
+    start: Feb 2019
+    end: Oct 2021
+    responsibilities:
+    - Implement and test service deployment for CICD system.
+    - Implement config file deployment for config center system.
+
+- company:
+    name: Sogou Co.
+    url: "https://www.sogou.com"
+    location: Beijing, China
+    overview: Sogou Co. is a company to offer searching service.
+  positions:
+  - designation: Senior Software Engineer
+    start: Aug 2017
+    end: Jan 2019
+    responsibilities:
+    - develop crash monitor system for Sogou Input on multi-platform.
+    - study animoji technology and develop render engine
   - designation: Junior Software Engineer
-    start: Nov 2017
-    end: Oct 2019
+    start: Jul 2015
+    end: Jul 2017
     responsibilities:
-    - Implement and test xyz feature for abc tool.
-    - Support client for abc tool.
-    - Learn k,d,w technology for xyz.
-
-- company:
-    name: PreExample Co.
-    url: "https://www.example.com"
-    location: Nowhere
-    overview: PreExample Co. is a gateway company to enter into Example co. So, nothing special here.
-  positions:
-  - designation: Software Engineer
-    start: March 2016
-    end: May 2017
-    responsibilities:
-    - Write lots of example codes.
-    - Read lots of examples.
-    - See lots of example videos.
-
-- company:
-    name: Intern Counting Company (ICC).
-    url: "https://www.example.com"
-    location: Intern Land
-    overview: Intern counting Company (ICC) is responsible for counting worldwide intern Engineers.
-  positions:
-  - designation: Intern
-    start: Jun 2015
-    end: Jan 2016
-    responsibilities:
-    - Count lost of interns.
-    - Count more interns.
-    - Count me as an intern.
+    - Write code style checking program.
+    - Write stack backtrace on windows.
+    - Write common ui components on Linux.
