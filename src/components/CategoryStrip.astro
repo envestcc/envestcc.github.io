@@ -1,0 +1,24 @@
+---
+import type { CategoryInfo } from '../lib/posts';
+
+interface Props {
+  categories: CategoryInfo[];
+  activeSlug?: string;
+}
+
+const { categories, activeSlug } = Astro.props;
+---
+
+<nav class="category-strip" aria-label="Categories">
+  <a href="/" class={!activeSlug ? 'active' : undefined}>All</a>
+  {
+    categories.map((cat) => (
+      <a
+        href={`/categories/${cat.slug}/`}
+        class={activeSlug === cat.slug ? 'active' : undefined}
+      >
+        {cat.name}
+      </a>
+    ))
+  }
+</nav>

@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CategoryStrip from '../../components/CategoryStrip.astro';
+import PostList from '../../components/PostList.astro';
+import { categoryToSlug, getCategories, getPublishedPosts } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  const categories = getCategories(posts);
+
+  return categories.map((cat) => ({
+    params: { category: cat.slug },
+    props: {
+      categoryName: cat.name,
+      categorySlug: cat.slug,
+      categories,
+      posts: posts.filter((p) => categoryToSlug(p.data.category) === cat.slug),
+    },
+  }));
+}
+
+const { categoryName, categorySlug, categories, posts } = Astro.props;
+---
+
+<BaseLayout
+  title={categoryName}
+  description={`Posts in ${categoryName}.`}
+  activeNav="writing"
+>
+  <CategoryStrip categories={categories} activeSlug={categorySlug} />
+  <PostList posts={posts} />
+</BaseLayout>

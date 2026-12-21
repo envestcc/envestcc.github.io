@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostList from '../components/PostList.astro';
+import { getPublishedPosts, type PostEntry } from '../lib/posts';
+
+const posts = await getPublishedPosts();
+
+const byYear = new Map<number, PostEntry[]>();
+for (const post of posts) {
+  const year = post.data.date.getUTCFullYear();
+  const list = byYear.get(year) ?? [];
+  list.push(post);
+  byYear.set(year, list);
+}
+
+const years = Array.from(byYear.entries()).sort((a, b) => b[0] - a[0]);
+---
+
+<BaseLayout title="Archive" description="All posts grouped by year." activeNav="archive">
+  {
+    years.map(([year, yearPosts]) => (
+      <section aria-labelledby={`year-${year}`}>
+        <h2 class="archive-year" id={`year-${year}`}>{year}</h2>
+        <PostList posts={yearPosts} />
+      </section>
+    ))
+  }
+</BaseLayout>
