@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../lib/posts';
+---
+
+<BaseLayout title="About" description={`About ${SITE.author}.`} activeNav="about">
+  <article class="prose">
+    <h1 class="article-title">About</h1>
+    <p>
+      I am Chen Chen, a software engineer interested in backend engineering, systems programming, and infrastructure.
+    </p>
+    <p>
+      This site collects technical notes and essays—primarily around Linux internals, RISC-V, eBPF, and systems software.
+    </p>
+    <h2>Elsewhere</h2>
+    <ul>
+      <li>GitHub: <a href={SITE.github} target="_blank" rel="noopener noreferrer">@envestcc</a></li>
+      <li>Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+      <li>Feed: <a href="/rss.xml">RSS</a></li>
+    </ul>
+  </article>
+</BaseLayout>

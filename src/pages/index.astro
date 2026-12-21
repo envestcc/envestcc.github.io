@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CategoryStrip from '../components/CategoryStrip.astro';
+import PostList from '../components/PostList.astro';
+import { getCategories, getPublishedPosts } from '../lib/posts';
+
+const posts = await getPublishedPosts();
+const categories = getCategories(posts);
+---
+
+<BaseLayout activeNav="writing">
+  <CategoryStrip categories={categories} />
+  <PostList posts={posts} />
+</BaseLayout>
