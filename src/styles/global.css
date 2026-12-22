@@ -192,13 +192,31 @@ html[data-theme="dark"] .astro-code span {
   border-collapse: collapse;
   margin: 1.5em 0;
   font-family: var(--font-sans);
-  font-size: 14px;
+  font-size: 13.5px;
   line-height: 1.55;
   display: block;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
-.prose th, .prose td { padding: 8px 12px; border-bottom: 1px solid var(--hairline); text-align: left; }
-.prose th { font-weight: 600; color: var(--heading); border-bottom-width: 1.5px; }
+.prose th, .prose td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--hairline);
+  text-align: left;
+  vertical-align: top;
+}
+.prose th {
+  font-weight: 600;
+  color: var(--heading);
+  border-bottom-width: 1.5px;
+  white-space: nowrap;
+}
+.prose td {
+  min-width: 6.5em;
+}
+.prose td:first-child {
+  white-space: nowrap;
+  min-width: auto;
+}
 
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
 .prose .footnotes {
